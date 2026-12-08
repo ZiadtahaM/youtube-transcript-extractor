@@ -1,0 +1,21 @@
+Real run output of yt_transcripts.py, 2026-12-07 20:36 UTC.
+Input redacted: the video id and URL are replaced with <video-id>. Nothing else was changed.
+What it shows: YouTube answered this machine with a bot check for every player client, so 0 transcripts were written.
+That is YouTube's door, not the script. See README for the two ways to get past it.
+
+RUN LOG - 2026-12-07 20:36 UTC
+
+
+1) default client, single video:
+
+
+0 transcripts written to /tmp/ytout
+no subtitle track found for any input
+
+
+2) alternate player clients, same video:
+   tv             ERROR: [youtube] <video-id>: Sign in to confirm you’re not a bot. This helps protect our com
+   android_vr     ERROR: [youtube] <video-id>: Sign in to confirm you’re not a bot. This helps protect our com
+   ios            ERROR: [youtube] <video-id>: Sign in to confirm you’re not a bot. Use --cookies-from-browser
+   mweb           ERROR: [youtube] <video-id>: Sign in to confirm you’re not a bot. This helps protect our com
+   web_embedded   ERROR: [youtube] <video-id>: Sign in to confirm you’re not a bot. This helps protect our com
